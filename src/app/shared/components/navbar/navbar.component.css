@@ -1,0 +1,82 @@
+.navbar {
+  background-color: #080808;
+}
+
+.navbar .container {
+  position: relative;
+}
+.nav-item a {
+  color: var(--white-text);
+  font-weight: bold;
+  font-size: 14px;
+}
+.nav-link.active {
+  color: var(--gold) !important;
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  background: var(--gold);
+  height: 2px;
+  top: 100%;
+  left: 10%;
+  right: 10%;
+}
+
+@media only screen and (max-width: 991px) {
+  .nav-link.active::after {
+    left: 0;
+    right: 90%;
+  }
+  .hire-me-btn {
+    width: 30%;
+    margin-left: 0 !important;
+  }
+}
+
+.navbar-brand {
+  max-width: 65px;
+}
+
+.hire-me-btn {
+  border: 1px solid var(--gold);
+  border-radius: 15px;
+  margin-left: 12px;
+  padding: 0 15px 0 10px;
+  transition: all 0.3s;
+}
+
+.hire-me-btn a {
+  color: #f7f7f5;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.hire-me-btn a span{
+    position: relative;
+    transition: all 0.3s;
+}
+
+.hire-me-btn:hover a span{
+    margin-left: 5px;
+}
+
+.hire-me-btn:hover {
+  background-color: var(--gold);
+}
+
+.hire-me-btn:hover a {
+  color: white;
+}
+
+.navbar .container::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 120%;
+  background-color: #2a251c;
+  height: 1px;
+}
