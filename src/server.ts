@@ -10,7 +10,16 @@ import { join } from 'node:path';
 const browserDistFolder = join(import.meta.dirname, '../browser');
 
 const app = express();
-const angularApp = new AngularNodeAppEngine();
+const angularApp = new AngularNodeAppEngine({
+  allowedHosts: ['dm0ww5dx-4200.uks1.devtunnels.ms'],
+  trustProxyHeaders: [
+    'x-forwarded-host',
+    'x-forwarded-scheme',
+    'x-forwarded-proto',
+    'x-forwarded-for',
+    'x-forwarded-port',
+  ],
+});
 
 /**
  * Example Express Rest API endpoints can be defined here.
@@ -41,9 +50,7 @@ app.use(
 app.use((req, res, next) => {
   angularApp
     .handle(req)
-    .then((response) =>
-      response ? writeResponseToNodeResponse(response, res) : next(),
-    )
+    .then((response) => (response ? writeResponseToNodeResponse(response, res) : next()))
     .catch(next);
 });
 

@@ -1,0 +1,115 @@
+.main-bg {
+  display: flow-root;
+}
+
+h1 {
+  color: #f7f7f5;
+  font-weight: bold;
+  font-size: 58px;
+}
+
+/* .right-content {
+  background-image:
+    linear-gradient(var(--gold) 1px, transparent 1px),
+    linear-gradient(90deg, var(--gold) 1px, transparent 1px);
+  background-size: 25px 25px;
+  background-position: center;
+} */
+
+.right-content {
+  background-image: radial-gradient(circle, var(--gold) 3%, transparent 70%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+@media only screen and (min-width: 991px) {
+  .right-content {
+    min-height: 520px;
+  }
+}
+.right-content::after {
+  position: absolute;
+  content: '';
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 70%;
+  height: 70%;
+}
+.right-content::before {
+  position: absolute;
+  content: '';
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 50%;
+  height: 50%;
+}
+.right-logo {
+  font-size: 170px;
+  font-weight: bold;
+  text-align: center;
+  color: #f7f7f5;
+}
+
+.w-md-50 {
+  width: 100%;
+}
+
+@media only screen and (min-width: 768px) {
+  .w-md-50 {
+    width: 50%;
+  }
+}
+
+.left-content h3 {
+  color: #ffc44d;
+  /* display: flex; */
+  margin: 0 0.5rem;
+}
+
+.left-content h3::after {
+  content: '\2022';
+  position: relative;
+  left: 8px;
+  text-align: center;
+}
+
+.left-content h3:last-child::after {
+  content: '';
+}
+
+.brief {
+  font-size: 18px;
+}
+.view-work {
+  padding: 14px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background-color: var(--gold);
+  color: black;
+  font-weight: bold;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.view-work span {
+  transition: all 0.3s;
+}
+.view-work:hover span {
+  margin-left: 5px;
+}
+
+.download-cv {
+  background-color: transparent;
+  padding: 14px;
+  color: #f7f7f5;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+
+.download-cv:hover {
+  background-color: var(--gold);
+  color: #f7f7f5;
+}

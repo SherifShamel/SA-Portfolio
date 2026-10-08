@@ -1,6 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
 :root {
   background-color: #080808;
+  --main-dark-background: #080808;
   --gold: #f29715;
   --white-text: #a7a7a2;
+}
+
+.main-color {
+  color: var(--gold);
+}
+
+.main-bg {
+  background-color: var(--main-dark-background);
+}
+
+.secondary-color {
+  color: var(--white-text);
 }
