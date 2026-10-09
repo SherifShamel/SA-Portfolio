@@ -83,9 +83,7 @@ h1 {
   content: '';
 }
 
-.brief {
-  font-size: 18px;
-}
+
 .view-work {
   padding: 14px;
   border: 1px solid var(--gold);

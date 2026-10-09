@@ -1,0 +1,54 @@
+:host {
+  display: block;
+  background-color: var(--main-dark-background);
+}
+
+.nav-link.active {
+  background-color: var(--gold) !important;
+  color: black;
+  font-weight: bold;
+}
+
+.nav-link {
+  border: 1px solid var(--gold);
+  color: white;
+}
+#pills-tab {
+  gap: 0.5rem;
+}
+.project-card {
+  border: 1px solid #29251e;
+  border-radius: 12px;
+  padding: 12px;
+  position: relative;
+}
+.project-card .card img {
+  padding: 4px;
+  border: 1px solid #39352d;
+}
+.card {
+  background-color: transparent;
+}
+.card-title {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.card-text {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: bold;
+}
+.project-desc {
+  font-size: 11px;
+  color: var(--white-text);
+}
+
+.btn-solid{
+    color: var(--gold);
+    text-decoration: none;
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+}

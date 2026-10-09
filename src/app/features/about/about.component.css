@@ -9,9 +9,7 @@
   flex-direction: column;
   justify-content: space-between;
 }
-.about-text {
-  font-size: 18px;
-}
+
 .about-title {
   font-weight: bold;
   font-size: 50px;
