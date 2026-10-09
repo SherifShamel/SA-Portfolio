@@ -6,8 +6,25 @@
   --white-text: #a7a7a2;
 }
 
+::-webkit-scrollbar {
+  width: 15px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--white-text);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 18px;
+  border: 2px solid black;
+}
+
 .main-color {
   color: var(--gold);
+}
+
+.soft-gold {
+  color: #ffc44d;
 }
 
 .main-bg {
@@ -16,4 +33,17 @@
 
 .secondary-color {
   color: var(--white-text);
+}
+
+@media only screen and (min-width: 768px) {
+  .w-md-50 {
+    width: 50% !important;
+  }
+}
+
+.semi-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--gold);
+  text-transform: uppercase;
 }
