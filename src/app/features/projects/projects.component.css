@@ -1,4 +1,5 @@
 :host {
+  overflow: hidden;
   display: block;
   background-color: var(--main-dark-background);
 }
@@ -15,6 +16,7 @@
 }
 #pills-tab {
   gap: 0.5rem;
+  margin-bottom: 2rem;
 }
 .project-card {
   border: 1px solid #29251e;
@@ -22,6 +24,7 @@
   padding: 12px;
   position: relative;
 }
+
 .project-card .card img {
   padding: 4px;
   border: 1px solid #39352d;
@@ -29,6 +32,7 @@
 .card {
   background-color: transparent;
 }
+
 .card-title {
   color: white;
   font-weight: bold;
@@ -45,10 +49,33 @@
   color: var(--white-text);
 }
 
-.btn-solid{
-    color: var(--gold);
-    text-decoration: none;
-    position: absolute;
-    bottom: 0;
-    right: 10%;
+.btn-solid {
+  color: var(--gold);
+  text-decoration: none;
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+}
+.card img{
+  transition: all 0.3s;
+}
+.card img:hover{
+  position: relative;
+  z-index: 2;
+  scale: 1.5;
+  padding: 0 !important;
+  border: none !important;
+}
+.technologies {
+  display: inline-block;
+  margin-bottom: 0;
+}
+
+.tech p.technologies::after {
+  content: '\25CF';
+  position: relative;
+  margin: 0 4px;
+}
+.tech p.technologies:last-child::after {
+  content: '';
 }

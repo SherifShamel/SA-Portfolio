@@ -27,15 +27,15 @@
       <li class="nav-item" role="presentation">
         <button
           class="nav-link"
-          id="pills-profile-tab"
+          id="pills-native-tab"
           data-bs-toggle="tab"
-          data-bs-target="#pills-profile"
+          data-bs-target="#pills-native"
           type="button"
           role="tab"
-          aria-controls="pills-profile"
+          aria-controls="pills-native"
           aria-selected="false"
         >
-          Profile
+          Native
         </button>
       </li>
       <li class="nav-item" role="presentation">
@@ -68,9 +68,7 @@
                 <img src="..." class="card-img-top" alt="..." />
                 <div class="card-body">
                   <h4 class="card-title">CineStation</h4>
-                  <p class="card-text">
-                    Angular • Tailwind • TMDB API.
-                  </p>
+                  <p class="card-text">Angular • Tailwind • TMDB API.</p>
                   <p class="project-desc">Movie & TV discovery platform</p>
                   <a href="#" class="btn-solid theme-primary text-end">Case &rarr;</a>
                 </div>
@@ -81,14 +79,32 @@
       </div>
       <div
         class="tab-pane"
-        id="pills-profile"
+        id="pills-native"
         role="tabpanel"
-        aria-labelledby="pills-profile-tab"
+        aria-labelledby="pills-native-tab"
         tabindex="0"
       >
-        <p>
-          This is some placeholder content the <strong>Profile tab’s</strong> associated content.
-        </p>
+        <div class="row gy-3">
+          @for (project of projects; track $index) {
+            <div class="col-md-4">
+              <div class="project-card h-100">
+                <section class="card">
+                  <img [src]="project.url" class="card-img-top" [alt]="project.name" />
+                  <div class="card-body">
+                    <h4 class="card-title">{{ project.name }}</h4>
+                    <div class="tech">
+                      @for (tech of project.technologies; track $index) {
+                        <p class="card-text technologies">{{ tech }}</p>
+                      }
+                    </div>
+                    <p class="project-desc">{{ project.description }}</p>
+                    <a href="#" class="btn-solid theme-primary text-end">Case &rarr;</a>
+                  </div>
+                </section>
+              </div>
+            </div>
+          }
+        </div>
       </div>
       <div
         class="tab-pane"

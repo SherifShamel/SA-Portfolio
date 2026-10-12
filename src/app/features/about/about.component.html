@@ -32,7 +32,7 @@
       <div class="right-content w-md-50">
         <div class="experience">
           <p class="semi-title">Experience</p>
-          <div class="experience-slot">
+          <!-- <div class="experience-slot">
             <p class="main-color date">11/2025 — Present</p>
             <h3 class="company-title">Vision22</h3>
             <p class="title-desc secondary-color">Frontend Web Developer • Native</p>
@@ -47,6 +47,14 @@
             <h3 class="company-title">Route Training Center</h3>
             <p class="title-desc secondary-color">Frontend Web Developer • Angular</p>
           </div>
+          <h1>------------------------</h1> -->
+          @for (exp of experiences; track $index) {
+            <div class="experience-slot">
+            <p class="main-color date">{{exp.startDate}} - {{exp.endDate}}</p>
+            <h3 class="company-title">{{exp.companyName}}</h3>
+            <p class="title-desc secondary-color">{{exp.description}}</p>
+          </div>
+          }
         </div>
       </div>
     </div>
