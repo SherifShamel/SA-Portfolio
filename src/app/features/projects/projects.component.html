@@ -10,6 +10,7 @@
     </p>
     <!-- Projects section -->
     <ul class="nav nav-pills" id="pills-tab" role="tablist">
+      <!-- all projects -->
       <li class="nav-item" role="presentation">
         <button
           class="nav-link active"
@@ -24,6 +25,8 @@
           All
         </button>
       </li>
+
+      <!-- native projects -->
       <li class="nav-item" role="presentation">
         <button
           class="nav-link"
@@ -38,22 +41,42 @@
           Native
         </button>
       </li>
+
+      <!-- framework projects -->
       <li class="nav-item" role="presentation">
         <button
           class="nav-link"
-          id="pills-contact-tab"
+          id="pills-framework-tab"
           data-bs-toggle="tab"
-          data-bs-target="#pills-contact"
+          data-bs-target="#pills-framework"
           type="button"
           role="tab"
-          aria-controls="pills-contact"
+          aria-controls="pills-framework"
           aria-selected="false"
         >
-          Contact
+          Framework
+        </button>
+      </li>
+
+      <!-- Wordpress projects -->
+      <li class="nav-item" role="presentation">
+        <button
+          class="nav-link"
+          id="pills-wordpress-tab"
+          data-bs-toggle="tab"
+          data-bs-target="#pills-wordpress"
+          type="button"
+          role="tab"
+          aria-controls="pills-wordpress"
+          aria-selected="false"
+        >
+          Wordpress
         </button>
       </li>
     </ul>
+
     <div class="tab-content" id="pills-tabContent">
+      <!-- all -->
       <div
         class="tab-pane show active"
         id="pills-all"
@@ -61,22 +84,14 @@
         aria-labelledby="pills-all-tab"
         tabindex="0"
       >
-        <div class="row">
-          <div class="col-md-4">
-            <div class="project-card">
-              <section class="card">
-                <img src="..." class="card-img-top" alt="..." />
-                <div class="card-body">
-                  <h4 class="card-title">CineStation</h4>
-                  <p class="card-text">Angular • Tailwind • TMDB API.</p>
-                  <p class="project-desc">Movie & TV discovery platform</p>
-                  <a href="#" class="btn-solid theme-primary text-end">Case &rarr;</a>
-                </div>
-              </section>
-            </div>
-          </div>
-        </div>
+        <app-native-projects></app-native-projects>
+
+        <app-framework-projects></app-framework-projects>
+
+        <app-wordpress-projects></app-wordpress-projects>
       </div>
+
+      <!-- native -->
       <div
         class="tab-pane"
         id="pills-native"
@@ -84,49 +99,29 @@
         aria-labelledby="pills-native-tab"
         tabindex="0"
       >
-        <div class="row gy-3">
-          @for (project of projects; track $index) {
-            <div class="col-md-4">
-              <div class="project-card h-100">
-                <section class="card">
-                  <img [src]="project.url" class="card-img-top" [alt]="project.name" />
-                  <div class="card-body">
-                    <h4 class="card-title">{{ project.name }}</h4>
-                    <div class="tech">
-                      @for (tech of project.technologies; track $index) {
-                        <p class="card-text technologies">{{ tech }}</p>
-                      }
-                    </div>
-                    <p class="project-desc">{{ project.description }}</p>
-                    <a href="#" class="btn-solid theme-primary text-end">Case &rarr;</a>
-                  </div>
-                </section>
-              </div>
-            </div>
-          }
-        </div>
+        <app-native-projects></app-native-projects>
       </div>
+
+      <!-- Framework Projects -->
       <div
         class="tab-pane"
-        id="pills-contact"
+        id="pills-framework"
         role="tabpanel"
-        aria-labelledby="pills-contact-tab"
+        aria-labelledby="pills-framework-tab"
         tabindex="0"
       >
-        <p>
-          This is some placeholder content the <strong>Contact tab’s</strong> associated content.
-        </p>
+        <app-framework-projects></app-framework-projects>
       </div>
+
+      <!-- Framework Projects -->
       <div
         class="tab-pane"
-        id="pills-disabled"
+        id="pills-wordpress"
         role="tabpanel"
-        aria-labelledby="pills-disabled-tab"
+        aria-labelledby="pills-wordpress-tab"
         tabindex="0"
       >
-        <p>
-          This is some placeholder content the <strong>Disabled tab’s</strong> associated content.
-        </p>
+        <app-wordpress-projects></app-wordpress-projects>
       </div>
     </div>
   </div>

@@ -1,0 +1,24 @@
+@if (!isLoading) {
+  <p class="text-white my-2 projects-title">Wordpress Projects</p>
+}
+<div class="row gy-3">
+  @for (project of projects; track $index) {
+    <div class="col-md-4">
+      <div class="project-card h-100">
+        <section class="card">
+          <img [src]="project.url" class="card-img-top" [alt]="project.name" />
+          <div class="card-body">
+            <h4 class="card-title">{{ project.name }}</h4>
+            <div class="tech">
+              @for (tech of project.technologies; track $index) {
+                <p class="card-text technologies">{{ tech }}</p>
+              }
+            </div>
+            <p class="project-desc">{{ project.description }}</p>
+            <a href="#" class="btn-solid theme-primary text-end">Case &rarr;</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  }
+</div>

@@ -1,23 +1,13 @@
-import { Component, inject, OnInit } from '@angular/core';
-import { ProjectsService } from '../../shared/services/projects/projects.service';
-import { IProjects } from '../../core/interfaces/iprojects.interface';
+import { Component } from '@angular/core';
+import { NativeProjectsComponent } from './native-projects/native-projects.component';
+import { RouterLink, RouterOutlet } from '@angular/router';
+import { FrameworkProjectsComponent } from './framework-projects/framework-projects.component';
+import { WordpressProjectsComponent } from './wordpress-projects/wordpress-projects.component';
 
 @Component({
   selector: 'app-projects',
-  imports: [],
+  imports: [FrameworkProjectsComponent, NativeProjectsComponent, WordpressProjectsComponent],
   templateUrl: './projects.component.html',
   styleUrl: './projects.component.css',
 })
-export class ProjectsComponent implements OnInit {
-  private readonly _projects = inject(ProjectsService);
-
-  projects: IProjects[] = [];
-  ngOnInit(): void {
-    this._projects.getProjects().subscribe({
-      next: (e) => {
-        this.projects = e.record
-        console.log(e.record);
-      },
-    });
-  }
-}
+export class ProjectsComponent {}
