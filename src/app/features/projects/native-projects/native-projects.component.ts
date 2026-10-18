@@ -13,13 +13,16 @@ export class NativeProjectsComponent implements OnInit {
   private readonly _projects = inject(ProjectsService);
 
   projects: IProjects[] = [];
-  isLoading:boolean = true;
+  isLoading: boolean = true;
   ngOnInit(): void {
     this._projects.getNativeProjects().subscribe({
       next: (e) => {
         this.projects = e.record;
-        this.isLoading = false
+        this.isLoading = false;
         console.log(e.record);
+      },
+      error: (err) => {
+        console.log(err);
       },
     });
   }
