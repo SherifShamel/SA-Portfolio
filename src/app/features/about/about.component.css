@@ -33,6 +33,7 @@
   justify-content: space-around;
   position: relative;
 }
+
 .experience-slot::before {
   content: '';
   position: absolute;

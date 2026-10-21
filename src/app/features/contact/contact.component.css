@@ -1,0 +1,118 @@
+:host {
+  background-color: var(--main-dark-background);
+  display: block;
+}
+
+.contact-email {
+  padding: 14px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background-color: var(--gold);
+  color: black;
+  font-weight: bold;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.contact-media-btn {
+  padding: 14px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background-color: transparent;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.contact-media-btn i {
+  transition: all 0.2s;
+  display: inline-block;
+}
+
+.contact-media-btn:hover i {
+  scale: 1.5;
+}
+
+.right-area {
+  background-color: #101010;
+  border: 1px solid #29251e;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.availability {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.availability span {
+  font-size: 14px;
+  margin-inline-end: 8px;
+  color: #f7f7f5;
+}
+
+.availability span::after {
+  content: '\25CF';
+  position: relative;
+  left: 4px;
+}
+
+.availability span:last-child::after {
+  content: '';
+}
+
+.principles {
+  padding: 22px;
+  border: 1px solid #4a3518;
+  border-radius: 6px;
+  background-color: #12100c;
+  align-items: center;
+}
+.principles h4 {
+  font-weight: bold;
+  margin-right: 4px;
+  font-size: 24px;
+  color: var(--gold);
+  margin: 0;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.principles h4::after {
+  content: '\25CF';
+  position: relative;
+  width: 1px;
+  left: 5px;
+}
+
+.principles h4:last-of-type::after {
+  content: '';
+}
+
+.points span {
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  margin-inline-end: 10px;
+}
+.points span::after {
+  content: '\25CF';
+  position: relative;
+  left: 5px;
+}
+
+.points span:last-child::after {
+  content: none;
+}
+
+.right h2 {
+  color: #f7f7f5;
+  font-weight: bold;
+  font-size: 34px;
+}
+
+hr {
+  color: #332D23;
+}
