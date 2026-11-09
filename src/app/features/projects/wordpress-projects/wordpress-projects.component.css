@@ -50,8 +50,8 @@
   position: relative;
   z-index: 2;
   scale: 1.2;
-  padding: 0 !important;
-  border: none !important;
+  /* padding: 0 !important; */
+  border-color: transparent !important;
 }
 
 .technologies {

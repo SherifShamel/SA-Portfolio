@@ -6,7 +6,9 @@
     <div class="col-md-4">
       <div class="project-card h-100">
         <section class="card">
-          <img [src]="project.url" class="card-img-top" [alt]="project.name" />
+          <div class="card-image">
+            <img [src]="project.url" class="card-img-top" [alt]="project.name" />
+          </div>
           <div class="card-body">
             <h4 class="card-title">{{ project.name }}</h4>
             <div class="tech">

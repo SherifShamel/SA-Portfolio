@@ -9,7 +9,11 @@ import { environment } from '../../../../environments/environment.development';
 export class ProjectsService {
   private readonly _httpClient = inject(HttpClient);
 
-  getAllProjects(): Observable<any> {
+  // getAllProjects(): Observable<any> {
+  //   return this._httpClient.get(`${environment.baseUrl}/69c3ac1daa77b81da9196585`);
+  // }
+
+  getSingleProject(): Observable<any> {
     return this._httpClient.get(`${environment.baseUrl}/69c3ac1daa77b81da9196585`);
   }
 

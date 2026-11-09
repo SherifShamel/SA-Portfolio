@@ -1,0 +1,43 @@
+<div class="container">
+  <h1 class="text-white my-2 projects-title">{{ project?.name }}</h1>
+  <p class="intro-text">{{ project?.description }}</p>
+  <div class="tech">
+    @for (tech of project?.technologies; track $index) {
+      <p class="text-capitalize technologies main-color">{{ tech }}</p>
+    }
+  </div>
+  <div class="d-flex gap-3 mt-4">
+    <a target="_blank" href="{{ project?.demo }}" class="website-link"
+      >Live Website <i class="bi bi-arrow-up-right"></i
+    ></a>
+    <a href="#" class="github-link">Github <i class="bi bi-arrow-up-right"></i></a>
+  </div>
+
+  <div class="mt-5 content p-4">
+    <div class="d-flex align-items-center justify-content-between">
+      <div class="left">
+        <h3 class="semi-title">{{ project?.name }}</h3>
+        <h4>{{ project?.name }}</h4>
+      </div>
+      <div class="right"></div>
+    </div>
+  </div>
+
+  <div class="mt-5">
+    <h5 class="main-color">What I Build</h5>
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <h6 class="text-white">Reusable Components</h6>
+        <p class="secondary-color">Structured the UI for maintainability and reuse.</p>
+      </div>
+      <div class="col-md-4">
+        <h6>Modern Angular</h6>
+        <p class="secondary-color">Signals, lazy loading, pipes and route reuse.</p>
+      </div>
+      <div class="col-md-4">
+        <h6>API integration</h6>
+        <p class="secondary-color">TMDB data with RxJS and concurrent requests.</p>
+      </div>
+    </div>
+  </div>
+</div>

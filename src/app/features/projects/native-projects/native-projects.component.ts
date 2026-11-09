@@ -1,10 +1,11 @@
 import { Component, CUSTOM_ELEMENTS_SCHEMA, inject, OnInit } from '@angular/core';
 import { IProjects } from '../../../core/interfaces/iprojects.interface';
 import { ProjectsService } from '../../../shared/services/projects/projects.service';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-native-projects',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './native-projects.component.html',
   styleUrl: './native-projects.component.css',
   schemas: [CUSTOM_ELEMENTS_SCHEMA],

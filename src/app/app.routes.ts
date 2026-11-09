@@ -6,6 +6,7 @@ import { SkillsComponent } from './features/skills/skills.component';
 import { NativeProjectsComponent } from './features/projects/native-projects/native-projects.component';
 import { FrameworkProjectsComponent } from './features/projects/framework-projects/framework-projects.component';
 import { ContactComponent } from './features/contact/contact.component';
+import { CaseStudyComponent } from './features/case-study/case-study.component';
 
 export const routes: Routes = [
   { path: 'home', component: HomeComponent, title: 'Home - Sherif Andrews' },
@@ -16,7 +17,8 @@ export const routes: Routes = [
     title: 'My Projects - Sherif Andrews',
   },
   { path: 'skills', component: SkillsComponent, title: 'My Skills - Sherif Andrews' },
-  { path: 'contact', component: ContactComponent, title: 'My Skills - Sherif Andrews' },
+  { path: 'case-study/:id', component: CaseStudyComponent, title: 'Case Study - Sherif Andrews' },
+  { path: 'contact', component: ContactComponent, title: 'Contact - Sherif Andrews' },
 
   { path: '', redirectTo: 'home', title: 'Home - Sherif Andrews', pathMatch: 'full' },
 ];

@@ -1,4 +1,3 @@
-
 #pills-tab {
   gap: 0.5rem;
   margin-bottom: 2rem;
@@ -42,16 +41,15 @@
   right: 10%;
 }
 
-.card img{
+.card img {
   transition: all 0.3s;
 }
 
-.card img:hover{
+.card img:hover {
   position: relative;
   z-index: 2;
   scale: 1.2;
-  padding: 0 !important;
-  border: none !important;
+  border-color: transparent !important;
 }
 
 .technologies {
