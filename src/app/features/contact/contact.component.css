@@ -3,6 +3,12 @@
   display: block;
 }
 
+.contact-btns a {
+  text-decoration: none;
+  font-style: unset;
+  align-content: center;
+}
+
 .contact-email {
   padding: 14px 18px;
   border: 1px solid var(--gold);
@@ -12,6 +18,14 @@
   font-weight: bold;
   font-size: 15px;
   transition: all 0.3s;
+}
+.contact-email span {
+  display: inline-block;
+  transition: all 0.3s;
+  font-size: 22px;
+}
+.contact-email:hover span {
+  transform: translateX(5px);
 }
 
 .contact-media-btn {
@@ -114,5 +128,5 @@
 }
 
 hr {
-  color: #332D23;
+  color: #332d23;
 }
