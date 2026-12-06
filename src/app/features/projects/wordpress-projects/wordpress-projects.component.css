@@ -54,6 +54,19 @@
   border-color: transparent !important;
 }
 
+.card-image {
+  background: url('./../../../../../public/assets/images/logo.png');
+  min-height: 123px;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.card-image img {
+  min-height: inherit;
+  object-fit: cover;
+}
+
 .technologies {
   display: inline-block;
   margin-bottom: 0;

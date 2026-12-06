@@ -23,6 +23,19 @@
   font-size: 18px;
 }
 
+.card-image {
+  background: url('./../../../../../public/assets/images/logo.png');
+  min-height: 123px;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.card-image img {
+  min-height: inherit;
+  object-fit: cover;
+}
+
 .card-text {
   color: var(--gold);
   font-size: 11px;

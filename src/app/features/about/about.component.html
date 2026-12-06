@@ -50,11 +50,15 @@
           <h1>------------------------</h1> -->
           @for (exp of experiences; track $index) {
             <div class="experience-slot">
-            <p class="main-color date">{{exp.startDate}} - {{exp.endDate}}</p>
-            <h3 class="company-title">{{exp.companyName}}</h3>
-            <h4 class="position-title secondary-color fw-bold">{{exp.title}}</h4>
-            <p class="title-desc secondary-color">{{exp.description}}</p>
-          </div>
+              <p class="main-color date">{{ exp.startDate }} - {{ exp.endDate }}</p>
+              <h3 class="company-title">{{ exp.companyName }}</h3>
+              <h4 class="position-title secondary-color fw-bold">{{ exp.title }}</h4>
+              <ul>
+                @for (desc of exp.description; track $index) {
+                  <li class="title-desc secondary-color">{{ desc }}</li>
+                }
+              </ul>
+            </div>
           }
         </div>
       </div>

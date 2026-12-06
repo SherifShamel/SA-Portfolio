@@ -5,9 +5,9 @@
 
 .left-content {
   display: flex;
-  gap: 1rem;
+  gap: 2rem;
   flex-direction: column;
-  justify-content: space-between;
+  /* justify-content: space-between; */
 }
 
 .about-title {
@@ -62,6 +62,6 @@
   margin: 0;
 }
 
-.position-title{
+.position-title {
   font-size: 18px;
 }

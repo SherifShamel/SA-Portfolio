@@ -19,7 +19,6 @@ export class FrameworkProjectsComponent implements OnInit {
       next: (e) => {
         this.projects = e.record;
         this.isLoading = false;
-        console.log(e.record);
       },
     });
   }

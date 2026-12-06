@@ -19,12 +19,12 @@
   font-size: 15px;
   transition: all 0.3s;
 }
-.contact-email span {
+.contact-email i {
   display: inline-block;
   transition: all 0.3s;
-  font-size: 22px;
+  /* font-size: 22px; */
 }
-.contact-email:hover span {
+.contact-email:hover i {
   transform: translateX(5px);
 }
 

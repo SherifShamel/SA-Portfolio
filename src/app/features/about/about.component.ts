@@ -17,7 +17,6 @@ export class AboutComponent implements OnInit {
     this._getExperience.getExperiences().subscribe({
       next: (e) => {
         this.experiences = e.record.experiences;
-        console.log(this.experiences);
       },
     });
   }
