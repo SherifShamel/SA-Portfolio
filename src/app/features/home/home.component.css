@@ -133,13 +133,14 @@ h1 {
   margin-left: 5px;
 }
 
-.download-cv {
+.download-cv{
   background-color: transparent;
   padding: 14px;
   color: #f7f7f5;
   border: 1px solid var(--gold);
   border-radius: 12px;
   transition: all 0.3s;
+  text-decoration: none;
 }
 
 .download-cv:hover {
