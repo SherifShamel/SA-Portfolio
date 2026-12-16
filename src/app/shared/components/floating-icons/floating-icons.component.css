@@ -1,0 +1,42 @@
+.floating-bg {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none; /* never blocks clicks */
+  z-index: 0;
+}
+
+.floating-icon {
+  position: absolute;
+  top: 0;
+  will-change: transform;
+  animation-name: float;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.floating-icon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--src) center / contain no-repeat;
+  filter: blur(17px) saturate(1.8);
+  transform: scale(1.5); /* glow extends past the icon edges */
+}
+
+@keyframes float {
+  from {
+    transform: translate3d(0, 110vh, 0) rotate(0deg);
+  }
+  to {
+    transform: translate3d(var(--drift), -20vh, 0) rotate(var(--rotate));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-icon {
+    animation: none;
+    display: none;
+  }
+}

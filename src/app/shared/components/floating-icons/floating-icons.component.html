@@ -1,0 +1,17 @@
+<div class="floating-bg" aria-hidden="true">
+  @for (icon of icons; track $index) {
+    <div
+      class="floating-icon"
+      [style.--src]="'url(' + icon.src + ')'"
+      [style.width.px]="icon.size"
+      [style.left.%]="icon.left"
+      [style.opacity]="icon.opacity"
+      [style.animation-duration.s]="icon.duration"
+      [style.animation-delay.s]="icon.delay"
+      [style.--drift]="icon.drift + 'px'"
+      [style.--rotate]="icon.rotate + 'deg'"
+    >
+      <img [src]="icon.src" alt="" />
+    </div>
+  }
+</div>

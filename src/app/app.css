@@ -1,3 +1,25 @@
-:root{
-    background-color: var(--main-dark-background);
+:root {
+  background-color: var(--main-dark-background);
+}
+
+.icon-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation-name: walking;
+  animation-duration: 3s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@keyframes walking {
+  33% {
+    transform: translateX(20vw) translateY(20vh);
+  }
+  77% {
+    transform: translateX(10vw) translateY(50vh);
+  }
+  100% {
+    transform: translateX(30vw) translateY(80vh);
+  }
 }
