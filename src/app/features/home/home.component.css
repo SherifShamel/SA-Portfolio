@@ -31,7 +31,9 @@ h1 {
   content: '';
   border-radius: 50%;
   position: absolute;
-  inset: 0;
+  /* inset: 0; */
+  height: clamp(50%, 70vw, 100%);
+  width: clamp(80%, 45vw, 100%);
   background: radial-gradient(circle, #f2961573 5%, transparent 55%);
   z-index: -1;
   animation: anime 2s ease-in-out infinite alternate;
@@ -133,7 +135,7 @@ h1 {
   margin-left: 5px;
 }
 
-.download-cv{
+.download-cv {
   background-color: transparent;
   padding: 14px;
   color: #f7f7f5;
